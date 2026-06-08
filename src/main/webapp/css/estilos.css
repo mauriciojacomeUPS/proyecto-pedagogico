@@ -1,0 +1,93 @@
+/* 1. Fuente y Estilos Globales */
+@import url('https://fonts.googleapis.com/css2?family=Fredoka+One&display=swap');
+
+body {
+    font-family: 'Fredoka One', cursive;
+    background-color: #E0F7FA; /* Azul cielo suave */
+    color: #4A4A4A;
+    margin: 0;
+}
+
+/* 2. El Encabezado Botánico (Hero) */
+header {
+    background: linear-gradient(135deg, #81C784, #4CAF50);
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+    border-bottom: 8px solid #388E3C;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* 3. Tarjetas de Contenido (Estilo Bosque) */
+.tarjeta-bosque {
+    background: #ffffff;
+    border-radius: 30px;
+    border: 5px solid #FFCC80; /* Borde naranja vibrante */
+    padding: 30px 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tarjeta-bosque:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 25px rgba(0,0,0,0.15);
+    border-color: #FFA726;
+}
+
+/* 4. Botones tipo Juego */
+.btn-juego {
+    border-radius: 50px;
+    padding: 12px 30px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: transform 0.2s, filter 0.2s;
+    border: none;
+}
+
+.btn-juego:hover {
+    transform: scale(1.05);
+    filter: brightness(1.1);
+}
+
+/* 5. Inputs (Formularios) */
+.form-control {
+    border-radius: 15px;
+    border: 2px solid #81C784;
+    padding: 12px;
+}
+
+.form-control:focus {
+    border-color: #4CAF50;
+    box-shadow: 0 0 10px rgba(76, 175, 80, 0.3);
+}
+
+/* 6. Utilidades y Títulos */
+.titulo-bosque {
+    color: #2E7D32;
+    text-shadow: 2px 2px #ffffff;
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+}
+
+/* 7. Estilos para el Juego (Kahoot) */
+.kahoot-btn {
+    color: white;
+    font-size: 1.5rem;
+    border: none;
+    padding: 20px;
+    border-radius: 15px;
+    margin: 10px;
+    transition: transform 0.2s, filter 0.2s;
+}
+
+.kahoot-btn:hover { transform: scale(1.03); filter: brightness(1.2); }
+.btn-red { background-color: #E53935; }
+.btn-blue { background-color: #1E88E5; }
+.btn-yellow { background-color: #FDD835; color: #333; }
+.btn-green { background-color: #43A047; }
+
+/* 8. Seguridad visual */
+img[src*="camion"], img[src*="truck"], .logo-camion {
+    display: none !important;
+}
